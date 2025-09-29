@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home - Education Website</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">EduSite</a>
+      <ul class="nav-links">
+        <li><a href="features.html">Features</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="placement.html">Placement</a></li>
+        <li><a href="course.html">Course</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="carousel-container">
+      <div class="carousel-slide fade" style="display: block;">
+        <img src="https://images.pexels.com/photos/4145196/pexels-photo-4145196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Students Studying" />
+        <div class="caption">Welcome to EduSite - Your Path to Success</div>
+      </div>
+
+      <div class="carousel-slide fade">
+        <img src="https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Classroom Interaction" />
+        <div class="caption">Interactive Learning Environment</div>
+      </div>
+
+      <div class="carousel-slide fade">
+        <img src="https://images.pexels.com/photos/4145198/pexels-photo-4145198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Graduation Ceremony" />
+        <div class="caption">Achieve Your Dreams</div>
+      </div>
+
+      <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+      <a class="next" onclick="changeSlide(1)">&#10095;</a>
+    </section>
+
+    <section class="intro animate-fadein">
+      <h1>Welcome to EduSite</h1>
+      <p>Your journey to knowledge and success starts here. Explore our courses, admission process, placement opportunities, and much more.</p>
+      <button onclick="window.location.href='course.html'">Explore Courses</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 EduSite. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
